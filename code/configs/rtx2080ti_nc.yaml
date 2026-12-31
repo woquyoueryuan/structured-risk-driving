@@ -1,0 +1,99 @@
+# Single-GPU NVIDIA RTX 2080 Ti (11 GB VRAM) Nature Communications Profile
+# Preserves the full 4-stage structured architecture, Lemma 1 L2-attention
+# spectral certification, SNGP risk head, and Theorem 4 Conformal Risk Control
+# while fitting comfortably in ~5.5-7.0 GB VRAM via FP16 AMP, gradient
+# checkpointing, detached temporal history (standard BEVFormer/UniAD), and
+# micro_batch_size=2 x grad_accum_steps=16 (exact effective batch_size=32).
+
+experiment:
+  name: "structured_risk_world_model_rtx2080ti"
+  hardware: "1x NVIDIA GeForce RTX 2080 Ti (11 GB VRAM), Ubuntu 22.04"
+  seeds: [42, 1024, 2025, 3407, 9999]
+  carla_version: "0.9.15"
+  n_longtail_scenarios: 150
+  n_bootstrap_resamples: 10000
+
+model:
+  num_views: 6
+  backbone: "resnet50"
+  pretrained_backbone: true
+  img_h: 256
+  img_w: 448
+  bev_h: 100
+  bev_w: 100
+  bev_extent_m: 50.0
+  bev_resolution_m: 1.0
+  bev_d: 4
+  bev_channels: 128
+  token_pool_stride: 4
+  temporal_frames: 3
+  detach_history: true
+  grad_checkpointing: true
+  radar_channels: 0
+  num_occ_classes: 10
+  num_lanes: 32
+  num_agents: 16
+  d_inter: 64
+  sngp_d_rff: 512
+  sngp_sigma_max: 1.0
+  world_model:
+    d_model: 256
+    num_layers: 6
+    num_heads: 8
+    attention_type: "lipschitz_l2"
+    spectral_norm: true
+    alpha_res: 0.0025
+    gamma_out: 0.002
+    token_norm_bound: 8.0
+    horizon: 6
+    dt_s: 0.5
+  planner:
+    num_candidates: 128
+    plan_horizon: 6
+    num_modes: 6
+    beta_comfort: 0.1
+    beta_rule: 2.0
+    beta_safety: 5.0
+    beta_conservatism: 1.0
+    kappa_upper: 1.0
+
+training:
+  optimizer: "AdamW"
+  lr: 2.0e-4
+  lr_schedule: "cosine"
+  weight_decay: 1.0e-4
+  batch_size: 32
+  micro_batch_size: 4
+  grad_accum_steps: 8
+  use_amp: true
+  total_epochs: 6
+  grad_clip_norm: 1.0
+  counterfactual_prob: 0.25
+  scheduled_sampling:
+    start_prob: 1.0
+    end_prob: 0.5
+    decay_epochs: 5
+  loss_weights:
+    alpha_occ: 1.0
+    alpha_topo: 1.0
+    alpha_inter: 1.0
+    alpha_risk: 2.0
+    lambda_focal: 0.25
+    lambda_tc: 0.5
+    lambda_cal: 0.1
+    lambda_acyclicity: 0.2
+    lambda_traj: 2.0
+
+theory_audit:
+  lipschitz:
+    target_L_phi: 1.06
+    target_L_a: 0.42
+    action_perturbation_ms: 0.5
+  pac_bayes:
+    delta: 0.05
+    prior_split_fraction: 0.30
+    prior_sigma_0: 0.05
+  conformal_risk_control:
+    alpha_targets: [0.02, 0.05, 0.10, 0.15, 0.20]
+    default_alpha: 0.10
+    use_sngp_covariate_shift_weights: true

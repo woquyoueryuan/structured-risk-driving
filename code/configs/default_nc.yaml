@@ -1,0 +1,83 @@
+# Default Nature Communications Experimental Configuration
+# Mirrors Methods & Supplementary Note 6 verbatim.
+
+experiment:
+  name: "structured_risk_world_model_nc"
+  seeds: [42, 1024, 2025, 3407, 9999]
+  carla_version: "0.9.15"
+  n_longtail_scenarios: 150
+  n_bootstrap_resamples: 10000
+
+model:
+  num_views: 6
+  backbone: "resnet50"
+  bev_h: 200
+  bev_w: 200
+  bev_resolution_m: 0.5
+  bev_d: 8
+  bev_channels: 256
+  temporal_frames: 3
+  radar_channels: 0
+  num_occ_classes: 10
+  num_lanes: 32
+  num_agents: 16
+  d_inter: 64
+  sngp_d_rff: 1024
+  sngp_sigma_max: 1.0
+  world_model:
+    d_model: 512
+    num_layers: 6
+    num_heads: 8
+    attention_type: "lipschitz_l2"
+    spectral_norm: true
+    alpha_res: 0.0133
+    token_norm_bound: 8.0
+    horizon: 10
+    dt_s: 0.4
+  planner:
+    num_candidates: 128
+    beta_comfort: 0.1
+    beta_rule: 2.0
+    beta_safety: 5.0
+    beta_conservatism: 1.0
+    kappa_upper: 1.0
+
+training:
+  optimizer: "AdamW"
+  lr: 2.0e-4
+  lr_schedule: "cosine"
+  weight_decay: 1.0e-4
+  batch_size: 32
+  total_epochs: 80
+  grad_clip_norm: 1.0
+  scheduled_sampling:
+    start_prob: 1.0
+    end_prob: 0.5
+    decay_epochs: 20
+  loss_weights:
+    alpha_occ: 1.0
+    alpha_topo: 1.0
+    alpha_inter: 1.0
+    alpha_risk: 2.0
+    lambda_focal: 0.25
+    lambda_tc: 0.5
+    lambda_cal: 0.1
+    lambda_acyclicity: 0.2
+  counterfactual:
+    generator: "conditional_diffusion"
+    weight_rule: "proportional_to_ensemble_disagreement"
+    outer_failure_mining_rounds: 3
+
+theory_audit:
+  lipschitz:
+    target_L_phi: 1.06
+    target_L_a: 0.42
+    action_perturbation_ms: 0.5
+  pac_bayes:
+    delta: 0.05
+    prior_split_fraction: 0.30
+    prior_sigma_0: 0.05
+  conformal_risk_control:
+    alpha_targets: [0.02, 0.05, 0.10, 0.15, 0.20]
+    default_alpha: 0.10
+    use_sngp_covariate_shift_weights: true

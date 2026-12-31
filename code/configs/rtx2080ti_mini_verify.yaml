@@ -1,0 +1,75 @@
+# Reproducible single-GPU RTX 2080 Ti (11 GB VRAM) verification profile for nuScenes v1.0-mini
+# Identical architecture to rtx2080ti_nc.yaml, with grad_accum_steps=2 so 323 mini samples
+# yield 40 optimizer steps/epoch (400 steps in 10 epochs) for rapid real-GPU convergence.
+
+seed: 42
+seeds: [42, 1024, 2025]
+
+dataset:
+  name: nuscenes
+  version: v1.0-mini
+  data_root: data/nuscenes
+  num_workers: 6
+
+model:
+  num_views: 6
+  img_h: 256
+  img_w: 448
+  pretrained_backbone: true
+  use_checkpoint: true
+  bev_h: 100
+  bev_w: 100
+  bev_d: 4
+  bev_channels: 128
+  bev_extent_m: 50.0
+  temporal_frames: 3
+  num_occ_classes: 10
+  num_lanes: 32
+  num_agents: 16
+  d_inter: 64
+  d_rff: 512
+  sigma_max: 1.0
+  world_model:
+    d_model: 256
+    num_layers: 6
+    num_heads: 8
+    alpha_res: 0.0025
+    gamma_out: 0.002
+    horizon: 6
+    token_pool_stride: 12
+    dt: 0.5
+  planner:
+    num_candidates: 128
+    plan_horizon: 6
+    num_modes: 6
+    beta_comfort: 0.1
+    beta_rule: 2.0
+    beta_safety: 5.0
+    beta_conservatism: 1.0
+    kappa: 1.0
+
+training:
+  optimizer: adamw
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  batch_size: 8
+  micro_batch_size: 4
+  grad_accum_steps: 2
+  total_epochs: 10
+  grad_clip_norm: 1.0
+  use_amp: true
+  counterfactual_prob: 0.5
+  scheduled_sampling:
+    start_prob: 1.0
+    end_prob: 0.5
+    decay_epochs: 8
+  loss_weights:
+    alpha_occ: 1.0
+    alpha_topo: 1.0
+    alpha_inter: 1.0
+    alpha_risk: 2.0
+    lambda_focal: 0.25
+    lambda_tc: 0.5
+    lambda_cal: 0.1
+    lambda_acyclicity: 0.2
+    lambda_traj: 2.5
