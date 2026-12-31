@@ -1,0 +1,2107 @@
+{
+  "version": "1.0.0",
+  "carla_version": "0.9.15",
+  "n_scenarios": 150,
+  "scenarios": [
+    {
+      "scenario_id": "LT-W001",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town01",
+      "severity": 0.1,
+      "seed": 10000,
+      "parameters": {
+        "precipitation_pct": 10.0,
+        "fog_density_pct": 1.5,
+        "sun_altitude_deg": 32.6,
+        "wetness_pct": 9.5
+      }
+    },
+    {
+      "scenario_id": "LT-W002",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town02",
+      "severity": 0.2,
+      "seed": 10001,
+      "parameters": {
+        "precipitation_pct": 20.0,
+        "fog_density_pct": 3.0,
+        "sun_altitude_deg": 30.1,
+        "wetness_pct": 19.0
+      }
+    },
+    {
+      "scenario_id": "LT-W003",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town03",
+      "severity": 0.3,
+      "seed": 10002,
+      "parameters": {
+        "precipitation_pct": 30.0,
+        "fog_density_pct": 4.5,
+        "sun_altitude_deg": 27.7,
+        "wetness_pct": 28.5
+      }
+    },
+    {
+      "scenario_id": "LT-W004",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town04",
+      "severity": 0.4,
+      "seed": 10003,
+      "parameters": {
+        "precipitation_pct": 40.0,
+        "fog_density_pct": 6.0,
+        "sun_altitude_deg": 25.2,
+        "wetness_pct": 38.0
+      }
+    },
+    {
+      "scenario_id": "LT-W005",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town05",
+      "severity": 0.5,
+      "seed": 10004,
+      "parameters": {
+        "precipitation_pct": 50.0,
+        "fog_density_pct": 7.5,
+        "sun_altitude_deg": 22.8,
+        "wetness_pct": 47.5
+      }
+    },
+    {
+      "scenario_id": "LT-W006",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town10HD",
+      "severity": 0.6,
+      "seed": 10005,
+      "parameters": {
+        "precipitation_pct": 60.0,
+        "fog_density_pct": 9.0,
+        "sun_altitude_deg": 20.3,
+        "wetness_pct": 57.0
+      }
+    },
+    {
+      "scenario_id": "LT-W007",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town01",
+      "severity": 0.7,
+      "seed": 10006,
+      "parameters": {
+        "precipitation_pct": 70.0,
+        "fog_density_pct": 10.5,
+        "sun_altitude_deg": 17.9,
+        "wetness_pct": 66.5
+      }
+    },
+    {
+      "scenario_id": "LT-W008",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town02",
+      "severity": 0.8,
+      "seed": 10007,
+      "parameters": {
+        "precipitation_pct": 80.0,
+        "fog_density_pct": 12.0,
+        "sun_altitude_deg": 15.4,
+        "wetness_pct": 76.0
+      }
+    },
+    {
+      "scenario_id": "LT-W009",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town03",
+      "severity": 0.9,
+      "seed": 10008,
+      "parameters": {
+        "precipitation_pct": 90.0,
+        "fog_density_pct": 13.5,
+        "sun_altitude_deg": 12.9,
+        "wetness_pct": 85.5
+      }
+    },
+    {
+      "scenario_id": "LT-W010",
+      "category": "adverse_weather",
+      "subtype": "heavy_rain",
+      "carla_town": "Town04",
+      "severity": 1.0,
+      "seed": 10009,
+      "parameters": {
+        "precipitation_pct": 100.0,
+        "fog_density_pct": 15.0,
+        "sun_altitude_deg": 10.5,
+        "wetness_pct": 95.0
+      }
+    },
+    {
+      "scenario_id": "LT-W011",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town02",
+      "severity": 0.1,
+      "seed": 10010,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 9.0,
+        "sun_altitude_deg": 32.6,
+        "wetness_pct": 2.0
+      }
+    },
+    {
+      "scenario_id": "LT-W012",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town03",
+      "severity": 0.2,
+      "seed": 10011,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 18.0,
+        "sun_altitude_deg": 30.1,
+        "wetness_pct": 4.0
+      }
+    },
+    {
+      "scenario_id": "LT-W013",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town04",
+      "severity": 0.3,
+      "seed": 10012,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 27.0,
+        "sun_altitude_deg": 27.7,
+        "wetness_pct": 6.0
+      }
+    },
+    {
+      "scenario_id": "LT-W014",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town05",
+      "severity": 0.4,
+      "seed": 10013,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 36.0,
+        "sun_altitude_deg": 25.2,
+        "wetness_pct": 8.0
+      }
+    },
+    {
+      "scenario_id": "LT-W015",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town10HD",
+      "severity": 0.5,
+      "seed": 10014,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 45.0,
+        "sun_altitude_deg": 22.8,
+        "wetness_pct": 10.0
+      }
+    },
+    {
+      "scenario_id": "LT-W016",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town01",
+      "severity": 0.6,
+      "seed": 10015,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 54.0,
+        "sun_altitude_deg": 20.3,
+        "wetness_pct": 12.0
+      }
+    },
+    {
+      "scenario_id": "LT-W017",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town02",
+      "severity": 0.7,
+      "seed": 10016,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 63.0,
+        "sun_altitude_deg": 17.9,
+        "wetness_pct": 14.0
+      }
+    },
+    {
+      "scenario_id": "LT-W018",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town03",
+      "severity": 0.8,
+      "seed": 10017,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 72.0,
+        "sun_altitude_deg": 15.4,
+        "wetness_pct": 16.0
+      }
+    },
+    {
+      "scenario_id": "LT-W019",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town04",
+      "severity": 0.9,
+      "seed": 10018,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 81.0,
+        "sun_altitude_deg": 12.9,
+        "wetness_pct": 18.0
+      }
+    },
+    {
+      "scenario_id": "LT-W020",
+      "category": "adverse_weather",
+      "subtype": "dense_fog",
+      "carla_town": "Town05",
+      "severity": 1.0,
+      "seed": 10019,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 90.0,
+        "sun_altitude_deg": 10.5,
+        "wetness_pct": 20.0
+      }
+    },
+    {
+      "scenario_id": "LT-W021",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town03",
+      "severity": 0.1,
+      "seed": 10020,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 1.5,
+        "sun_altitude_deg": -2.5,
+        "wetness_pct": 2.0
+      }
+    },
+    {
+      "scenario_id": "LT-W022",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town04",
+      "severity": 0.2,
+      "seed": 10021,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 3.0,
+        "sun_altitude_deg": -5.0,
+        "wetness_pct": 4.0
+      }
+    },
+    {
+      "scenario_id": "LT-W023",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town05",
+      "severity": 0.3,
+      "seed": 10022,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 4.5,
+        "sun_altitude_deg": -7.5,
+        "wetness_pct": 6.0
+      }
+    },
+    {
+      "scenario_id": "LT-W024",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town10HD",
+      "severity": 0.4,
+      "seed": 10023,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 6.0,
+        "sun_altitude_deg": -10.0,
+        "wetness_pct": 8.0
+      }
+    },
+    {
+      "scenario_id": "LT-W025",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town01",
+      "severity": 0.5,
+      "seed": 10024,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 7.5,
+        "sun_altitude_deg": -12.5,
+        "wetness_pct": 10.0
+      }
+    },
+    {
+      "scenario_id": "LT-W026",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town02",
+      "severity": 0.6,
+      "seed": 10025,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 9.0,
+        "sun_altitude_deg": -15.0,
+        "wetness_pct": 12.0
+      }
+    },
+    {
+      "scenario_id": "LT-W027",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town03",
+      "severity": 0.7,
+      "seed": 10026,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 10.5,
+        "sun_altitude_deg": -17.5,
+        "wetness_pct": 14.0
+      }
+    },
+    {
+      "scenario_id": "LT-W028",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town04",
+      "severity": 0.8,
+      "seed": 10027,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 12.0,
+        "sun_altitude_deg": -20.0,
+        "wetness_pct": 16.0
+      }
+    },
+    {
+      "scenario_id": "LT-W029",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town05",
+      "severity": 0.9,
+      "seed": 10028,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 13.5,
+        "sun_altitude_deg": -22.5,
+        "wetness_pct": 18.0
+      }
+    },
+    {
+      "scenario_id": "LT-W030",
+      "category": "adverse_weather",
+      "subtype": "night_low_lux",
+      "carla_town": "Town10HD",
+      "severity": 1.0,
+      "seed": 10029,
+      "parameters": {
+        "precipitation_pct": 0.0,
+        "fog_density_pct": 15.0,
+        "sun_altitude_deg": -25.0,
+        "wetness_pct": 20.0
+      }
+    },
+    {
+      "scenario_id": "LT-W031",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town04",
+      "severity": 0.1,
+      "seed": 10030,
+      "parameters": {
+        "precipitation_pct": 10.0,
+        "fog_density_pct": 1.5,
+        "sun_altitude_deg": -2.5,
+        "wetness_pct": 9.5
+      }
+    },
+    {
+      "scenario_id": "LT-W032",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town05",
+      "severity": 0.2,
+      "seed": 10031,
+      "parameters": {
+        "precipitation_pct": 20.0,
+        "fog_density_pct": 3.0,
+        "sun_altitude_deg": -5.0,
+        "wetness_pct": 19.0
+      }
+    },
+    {
+      "scenario_id": "LT-W033",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town10HD",
+      "severity": 0.3,
+      "seed": 10032,
+      "parameters": {
+        "precipitation_pct": 30.0,
+        "fog_density_pct": 4.5,
+        "sun_altitude_deg": -7.5,
+        "wetness_pct": 28.5
+      }
+    },
+    {
+      "scenario_id": "LT-W034",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town01",
+      "severity": 0.4,
+      "seed": 10033,
+      "parameters": {
+        "precipitation_pct": 40.0,
+        "fog_density_pct": 6.0,
+        "sun_altitude_deg": -10.0,
+        "wetness_pct": 38.0
+      }
+    },
+    {
+      "scenario_id": "LT-W035",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town02",
+      "severity": 0.5,
+      "seed": 10034,
+      "parameters": {
+        "precipitation_pct": 50.0,
+        "fog_density_pct": 7.5,
+        "sun_altitude_deg": -12.5,
+        "wetness_pct": 47.5
+      }
+    },
+    {
+      "scenario_id": "LT-W036",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town03",
+      "severity": 0.6,
+      "seed": 10035,
+      "parameters": {
+        "precipitation_pct": 60.0,
+        "fog_density_pct": 9.0,
+        "sun_altitude_deg": -15.0,
+        "wetness_pct": 57.0
+      }
+    },
+    {
+      "scenario_id": "LT-W037",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town04",
+      "severity": 0.7,
+      "seed": 10036,
+      "parameters": {
+        "precipitation_pct": 70.0,
+        "fog_density_pct": 10.5,
+        "sun_altitude_deg": -17.5,
+        "wetness_pct": 66.5
+      }
+    },
+    {
+      "scenario_id": "LT-W038",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town05",
+      "severity": 0.8,
+      "seed": 10037,
+      "parameters": {
+        "precipitation_pct": 80.0,
+        "fog_density_pct": 12.0,
+        "sun_altitude_deg": -20.0,
+        "wetness_pct": 76.0
+      }
+    },
+    {
+      "scenario_id": "LT-W039",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town10HD",
+      "severity": 0.9,
+      "seed": 10038,
+      "parameters": {
+        "precipitation_pct": 90.0,
+        "fog_density_pct": 13.5,
+        "sun_altitude_deg": -22.5,
+        "wetness_pct": 85.5
+      }
+    },
+    {
+      "scenario_id": "LT-W040",
+      "category": "adverse_weather",
+      "subtype": "rain_night_glare",
+      "carla_town": "Town01",
+      "severity": 1.0,
+      "seed": 10039,
+      "parameters": {
+        "precipitation_pct": 100.0,
+        "fog_density_pct": 15.0,
+        "sun_altitude_deg": -25.0,
+        "wetness_pct": 95.0
+      }
+    },
+    {
+      "scenario_id": "LT-O041",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town02",
+      "severity": 0.1,
+      "seed": 10040,
+      "parameters": {
+        "occluder_length_m": 5.25,
+        "trigger_ttc_s": 3.02,
+        "lateral_offset_m": 2.36,
+        "emerging_speed_ms": 1.82
+      }
+    },
+    {
+      "scenario_id": "LT-O042",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town03",
+      "severity": 0.2,
+      "seed": 10041,
+      "parameters": {
+        "occluder_length_m": 6.0,
+        "trigger_ttc_s": 2.84,
+        "lateral_offset_m": 2.22,
+        "emerging_speed_ms": 2.24
+      }
+    },
+    {
+      "scenario_id": "LT-O043",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town04",
+      "severity": 0.3,
+      "seed": 10042,
+      "parameters": {
+        "occluder_length_m": 6.75,
+        "trigger_ttc_s": 2.66,
+        "lateral_offset_m": 2.08,
+        "emerging_speed_ms": 2.66
+      }
+    },
+    {
+      "scenario_id": "LT-O044",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town05",
+      "severity": 0.4,
+      "seed": 10043,
+      "parameters": {
+        "occluder_length_m": 7.5,
+        "trigger_ttc_s": 2.48,
+        "lateral_offset_m": 1.94,
+        "emerging_speed_ms": 3.08
+      }
+    },
+    {
+      "scenario_id": "LT-O045",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town10HD",
+      "severity": 0.5,
+      "seed": 10044,
+      "parameters": {
+        "occluder_length_m": 8.25,
+        "trigger_ttc_s": 2.3,
+        "lateral_offset_m": 1.8,
+        "emerging_speed_ms": 3.5
+      }
+    },
+    {
+      "scenario_id": "LT-O046",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town01",
+      "severity": 0.6,
+      "seed": 10045,
+      "parameters": {
+        "occluder_length_m": 9.0,
+        "trigger_ttc_s": 2.12,
+        "lateral_offset_m": 1.66,
+        "emerging_speed_ms": 3.92
+      }
+    },
+    {
+      "scenario_id": "LT-O047",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town02",
+      "severity": 0.7,
+      "seed": 10046,
+      "parameters": {
+        "occluder_length_m": 9.75,
+        "trigger_ttc_s": 1.94,
+        "lateral_offset_m": 1.52,
+        "emerging_speed_ms": 4.34
+      }
+    },
+    {
+      "scenario_id": "LT-O048",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town03",
+      "severity": 0.8,
+      "seed": 10047,
+      "parameters": {
+        "occluder_length_m": 10.5,
+        "trigger_ttc_s": 1.76,
+        "lateral_offset_m": 1.38,
+        "emerging_speed_ms": 4.76
+      }
+    },
+    {
+      "scenario_id": "LT-O049",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town04",
+      "severity": 0.9,
+      "seed": 10048,
+      "parameters": {
+        "occluder_length_m": 11.25,
+        "trigger_ttc_s": 1.58,
+        "lateral_offset_m": 1.24,
+        "emerging_speed_ms": 5.18
+      }
+    },
+    {
+      "scenario_id": "LT-O050",
+      "category": "occlusion",
+      "subtype": "parked_van_pedestrian_dash",
+      "carla_town": "Town05",
+      "severity": 1.0,
+      "seed": 10049,
+      "parameters": {
+        "occluder_length_m": 12.0,
+        "trigger_ttc_s": 1.4,
+        "lateral_offset_m": 1.1,
+        "emerging_speed_ms": 5.6
+      }
+    },
+    {
+      "scenario_id": "LT-O051",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town03",
+      "severity": 0.1,
+      "seed": 10050,
+      "parameters": {
+        "occluder_length_m": 5.25,
+        "trigger_ttc_s": 3.02,
+        "lateral_offset_m": 2.36,
+        "emerging_speed_ms": 1.82
+      }
+    },
+    {
+      "scenario_id": "LT-O052",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town04",
+      "severity": 0.2,
+      "seed": 10051,
+      "parameters": {
+        "occluder_length_m": 6.0,
+        "trigger_ttc_s": 2.84,
+        "lateral_offset_m": 2.22,
+        "emerging_speed_ms": 2.24
+      }
+    },
+    {
+      "scenario_id": "LT-O053",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town05",
+      "severity": 0.3,
+      "seed": 10052,
+      "parameters": {
+        "occluder_length_m": 6.75,
+        "trigger_ttc_s": 2.66,
+        "lateral_offset_m": 2.08,
+        "emerging_speed_ms": 2.66
+      }
+    },
+    {
+      "scenario_id": "LT-O054",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town10HD",
+      "severity": 0.4,
+      "seed": 10053,
+      "parameters": {
+        "occluder_length_m": 7.5,
+        "trigger_ttc_s": 2.48,
+        "lateral_offset_m": 1.94,
+        "emerging_speed_ms": 3.08
+      }
+    },
+    {
+      "scenario_id": "LT-O055",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town01",
+      "severity": 0.5,
+      "seed": 10054,
+      "parameters": {
+        "occluder_length_m": 8.25,
+        "trigger_ttc_s": 2.3,
+        "lateral_offset_m": 1.8,
+        "emerging_speed_ms": 3.5
+      }
+    },
+    {
+      "scenario_id": "LT-O056",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town02",
+      "severity": 0.6,
+      "seed": 10055,
+      "parameters": {
+        "occluder_length_m": 9.0,
+        "trigger_ttc_s": 2.12,
+        "lateral_offset_m": 1.66,
+        "emerging_speed_ms": 3.92
+      }
+    },
+    {
+      "scenario_id": "LT-O057",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town03",
+      "severity": 0.7,
+      "seed": 10056,
+      "parameters": {
+        "occluder_length_m": 9.75,
+        "trigger_ttc_s": 1.94,
+        "lateral_offset_m": 1.52,
+        "emerging_speed_ms": 4.34
+      }
+    },
+    {
+      "scenario_id": "LT-O058",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town04",
+      "severity": 0.8,
+      "seed": 10057,
+      "parameters": {
+        "occluder_length_m": 10.5,
+        "trigger_ttc_s": 1.76,
+        "lateral_offset_m": 1.38,
+        "emerging_speed_ms": 4.76
+      }
+    },
+    {
+      "scenario_id": "LT-O059",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town05",
+      "severity": 0.9,
+      "seed": 10058,
+      "parameters": {
+        "occluder_length_m": 11.25,
+        "trigger_ttc_s": 1.58,
+        "lateral_offset_m": 1.24,
+        "emerging_speed_ms": 5.18
+      }
+    },
+    {
+      "scenario_id": "LT-O060",
+      "category": "occlusion",
+      "subtype": "semi_truck_cut_in",
+      "carla_town": "Town10HD",
+      "severity": 1.0,
+      "seed": 10059,
+      "parameters": {
+        "occluder_length_m": 12.0,
+        "trigger_ttc_s": 1.4,
+        "lateral_offset_m": 1.1,
+        "emerging_speed_ms": 5.6
+      }
+    },
+    {
+      "scenario_id": "LT-O061",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town04",
+      "severity": 0.1,
+      "seed": 10060,
+      "parameters": {
+        "occluder_length_m": 5.25,
+        "trigger_ttc_s": 3.02,
+        "lateral_offset_m": 2.36,
+        "emerging_speed_ms": 1.82
+      }
+    },
+    {
+      "scenario_id": "LT-O062",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town05",
+      "severity": 0.2,
+      "seed": 10061,
+      "parameters": {
+        "occluder_length_m": 6.0,
+        "trigger_ttc_s": 2.84,
+        "lateral_offset_m": 2.22,
+        "emerging_speed_ms": 2.24
+      }
+    },
+    {
+      "scenario_id": "LT-O063",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town10HD",
+      "severity": 0.3,
+      "seed": 10062,
+      "parameters": {
+        "occluder_length_m": 6.75,
+        "trigger_ttc_s": 2.66,
+        "lateral_offset_m": 2.08,
+        "emerging_speed_ms": 2.66
+      }
+    },
+    {
+      "scenario_id": "LT-O064",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town01",
+      "severity": 0.4,
+      "seed": 10063,
+      "parameters": {
+        "occluder_length_m": 7.5,
+        "trigger_ttc_s": 2.48,
+        "lateral_offset_m": 1.94,
+        "emerging_speed_ms": 3.08
+      }
+    },
+    {
+      "scenario_id": "LT-O065",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town02",
+      "severity": 0.5,
+      "seed": 10064,
+      "parameters": {
+        "occluder_length_m": 8.25,
+        "trigger_ttc_s": 2.3,
+        "lateral_offset_m": 1.8,
+        "emerging_speed_ms": 3.5
+      }
+    },
+    {
+      "scenario_id": "LT-O066",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town03",
+      "severity": 0.6,
+      "seed": 10065,
+      "parameters": {
+        "occluder_length_m": 9.0,
+        "trigger_ttc_s": 2.12,
+        "lateral_offset_m": 1.66,
+        "emerging_speed_ms": 3.92
+      }
+    },
+    {
+      "scenario_id": "LT-O067",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town04",
+      "severity": 0.7,
+      "seed": 10066,
+      "parameters": {
+        "occluder_length_m": 9.75,
+        "trigger_ttc_s": 1.94,
+        "lateral_offset_m": 1.52,
+        "emerging_speed_ms": 4.34
+      }
+    },
+    {
+      "scenario_id": "LT-O068",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town05",
+      "severity": 0.8,
+      "seed": 10067,
+      "parameters": {
+        "occluder_length_m": 10.5,
+        "trigger_ttc_s": 1.76,
+        "lateral_offset_m": 1.38,
+        "emerging_speed_ms": 4.76
+      }
+    },
+    {
+      "scenario_id": "LT-O069",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town10HD",
+      "severity": 0.9,
+      "seed": 10068,
+      "parameters": {
+        "occluder_length_m": 11.25,
+        "trigger_ttc_s": 1.58,
+        "lateral_offset_m": 1.24,
+        "emerging_speed_ms": 5.18
+      }
+    },
+    {
+      "scenario_id": "LT-O070",
+      "category": "occlusion",
+      "subtype": "intersection_building_blindspot",
+      "carla_town": "Town01",
+      "severity": 1.0,
+      "seed": 10069,
+      "parameters": {
+        "occluder_length_m": 12.0,
+        "trigger_ttc_s": 1.4,
+        "lateral_offset_m": 1.1,
+        "emerging_speed_ms": 5.6
+      }
+    },
+    {
+      "scenario_id": "LT-O071",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town05",
+      "severity": 0.1,
+      "seed": 10070,
+      "parameters": {
+        "occluder_length_m": 5.25,
+        "trigger_ttc_s": 3.02,
+        "lateral_offset_m": 2.36,
+        "emerging_speed_ms": 1.82
+      }
+    },
+    {
+      "scenario_id": "LT-O072",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town10HD",
+      "severity": 0.2,
+      "seed": 10071,
+      "parameters": {
+        "occluder_length_m": 6.0,
+        "trigger_ttc_s": 2.84,
+        "lateral_offset_m": 2.22,
+        "emerging_speed_ms": 2.24
+      }
+    },
+    {
+      "scenario_id": "LT-O073",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town01",
+      "severity": 0.3,
+      "seed": 10072,
+      "parameters": {
+        "occluder_length_m": 6.75,
+        "trigger_ttc_s": 2.66,
+        "lateral_offset_m": 2.08,
+        "emerging_speed_ms": 2.66
+      }
+    },
+    {
+      "scenario_id": "LT-O074",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town02",
+      "severity": 0.4,
+      "seed": 10073,
+      "parameters": {
+        "occluder_length_m": 7.5,
+        "trigger_ttc_s": 2.48,
+        "lateral_offset_m": 1.94,
+        "emerging_speed_ms": 3.08
+      }
+    },
+    {
+      "scenario_id": "LT-O075",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town03",
+      "severity": 0.5,
+      "seed": 10074,
+      "parameters": {
+        "occluder_length_m": 8.25,
+        "trigger_ttc_s": 2.3,
+        "lateral_offset_m": 1.8,
+        "emerging_speed_ms": 3.5
+      }
+    },
+    {
+      "scenario_id": "LT-O076",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town04",
+      "severity": 0.6,
+      "seed": 10075,
+      "parameters": {
+        "occluder_length_m": 9.0,
+        "trigger_ttc_s": 2.12,
+        "lateral_offset_m": 1.66,
+        "emerging_speed_ms": 3.92
+      }
+    },
+    {
+      "scenario_id": "LT-O077",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town05",
+      "severity": 0.7,
+      "seed": 10076,
+      "parameters": {
+        "occluder_length_m": 9.75,
+        "trigger_ttc_s": 1.94,
+        "lateral_offset_m": 1.52,
+        "emerging_speed_ms": 4.34
+      }
+    },
+    {
+      "scenario_id": "LT-O078",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town10HD",
+      "severity": 0.8,
+      "seed": 10077,
+      "parameters": {
+        "occluder_length_m": 10.5,
+        "trigger_ttc_s": 1.76,
+        "lateral_offset_m": 1.38,
+        "emerging_speed_ms": 4.76
+      }
+    },
+    {
+      "scenario_id": "LT-O079",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town01",
+      "severity": 0.9,
+      "seed": 10078,
+      "parameters": {
+        "occluder_length_m": 11.25,
+        "trigger_ttc_s": 1.58,
+        "lateral_offset_m": 1.24,
+        "emerging_speed_ms": 5.18
+      }
+    },
+    {
+      "scenario_id": "LT-O080",
+      "category": "occlusion",
+      "subtype": "bus_stop_cyclist_emerge",
+      "carla_town": "Town02",
+      "severity": 1.0,
+      "seed": 10079,
+      "parameters": {
+        "occluder_length_m": 12.0,
+        "trigger_ttc_s": 1.4,
+        "lateral_offset_m": 1.1,
+        "emerging_speed_ms": 5.6
+      }
+    },
+    {
+      "scenario_id": "LT-R081",
+      "category": "rare_agents",
+      "subtype": "construction_worker_zone",
+      "carla_town": "Town03",
+      "severity": 0.15,
+      "seed": 10080,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.02,
+        "visibility_contrast": 0.9,
+        "lane_intrusion_m": 0.67
+      }
+    },
+    {
+      "scenario_id": "LT-R082",
+      "category": "rare_agents",
+      "subtype": "construction_worker_zone",
+      "carla_town": "Town04",
+      "severity": 0.29,
+      "seed": 10081,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.51,
+        "visibility_contrast": 0.81,
+        "lane_intrusion_m": 0.92
+      }
+    },
+    {
+      "scenario_id": "LT-R083",
+      "category": "rare_agents",
+      "subtype": "construction_worker_zone",
+      "carla_town": "Town05",
+      "severity": 0.43,
+      "seed": 10082,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.0,
+        "visibility_contrast": 0.72,
+        "lane_intrusion_m": 1.17
+      }
+    },
+    {
+      "scenario_id": "LT-R084",
+      "category": "rare_agents",
+      "subtype": "construction_worker_zone",
+      "carla_town": "Town10HD",
+      "severity": 0.57,
+      "seed": 10083,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.5,
+        "visibility_contrast": 0.63,
+        "lane_intrusion_m": 1.43
+      }
+    },
+    {
+      "scenario_id": "LT-R085",
+      "category": "rare_agents",
+      "subtype": "construction_worker_zone",
+      "carla_town": "Town01",
+      "severity": 0.71,
+      "seed": 10084,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 2.98,
+        "visibility_contrast": 0.54,
+        "lane_intrusion_m": 1.68
+      }
+    },
+    {
+      "scenario_id": "LT-R086",
+      "category": "rare_agents",
+      "subtype": "construction_worker_zone",
+      "carla_town": "Town02",
+      "severity": 0.85,
+      "seed": 10085,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 3.48,
+        "visibility_contrast": 0.45,
+        "lane_intrusion_m": 1.93
+      }
+    },
+    {
+      "scenario_id": "LT-R087",
+      "category": "rare_agents",
+      "subtype": "construction_worker_zone",
+      "carla_town": "Town03",
+      "severity": 0.99,
+      "seed": 10086,
+      "parameters": {
+        "agent_count": 5.0,
+        "crossing_velocity_ms": 3.96,
+        "visibility_contrast": 0.36,
+        "lane_intrusion_m": 2.18
+      }
+    },
+    {
+      "scenario_id": "LT-R088",
+      "category": "rare_agents",
+      "subtype": "crossing_animal",
+      "carla_town": "Town04",
+      "severity": 0.15,
+      "seed": 10087,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.02,
+        "visibility_contrast": 0.9,
+        "lane_intrusion_m": 0.67
+      }
+    },
+    {
+      "scenario_id": "LT-R089",
+      "category": "rare_agents",
+      "subtype": "crossing_animal",
+      "carla_town": "Town05",
+      "severity": 0.29,
+      "seed": 10088,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.51,
+        "visibility_contrast": 0.81,
+        "lane_intrusion_m": 0.92
+      }
+    },
+    {
+      "scenario_id": "LT-R090",
+      "category": "rare_agents",
+      "subtype": "crossing_animal",
+      "carla_town": "Town10HD",
+      "severity": 0.43,
+      "seed": 10089,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.0,
+        "visibility_contrast": 0.72,
+        "lane_intrusion_m": 1.17
+      }
+    },
+    {
+      "scenario_id": "LT-R091",
+      "category": "rare_agents",
+      "subtype": "crossing_animal",
+      "carla_town": "Town01",
+      "severity": 0.57,
+      "seed": 10090,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.5,
+        "visibility_contrast": 0.63,
+        "lane_intrusion_m": 1.43
+      }
+    },
+    {
+      "scenario_id": "LT-R092",
+      "category": "rare_agents",
+      "subtype": "crossing_animal",
+      "carla_town": "Town02",
+      "severity": 0.71,
+      "seed": 10091,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 2.98,
+        "visibility_contrast": 0.54,
+        "lane_intrusion_m": 1.68
+      }
+    },
+    {
+      "scenario_id": "LT-R093",
+      "category": "rare_agents",
+      "subtype": "crossing_animal",
+      "carla_town": "Town03",
+      "severity": 0.85,
+      "seed": 10092,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 3.48,
+        "visibility_contrast": 0.45,
+        "lane_intrusion_m": 1.93
+      }
+    },
+    {
+      "scenario_id": "LT-R094",
+      "category": "rare_agents",
+      "subtype": "crossing_animal",
+      "carla_town": "Town04",
+      "severity": 0.99,
+      "seed": 10093,
+      "parameters": {
+        "agent_count": 5.0,
+        "crossing_velocity_ms": 3.96,
+        "visibility_contrast": 0.36,
+        "lane_intrusion_m": 2.18
+      }
+    },
+    {
+      "scenario_id": "LT-R095",
+      "category": "rare_agents",
+      "subtype": "fallen_cargo_debris",
+      "carla_town": "Town05",
+      "severity": 0.15,
+      "seed": 10094,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.02,
+        "visibility_contrast": 0.9,
+        "lane_intrusion_m": 0.67
+      }
+    },
+    {
+      "scenario_id": "LT-R096",
+      "category": "rare_agents",
+      "subtype": "fallen_cargo_debris",
+      "carla_town": "Town10HD",
+      "severity": 0.29,
+      "seed": 10095,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.51,
+        "visibility_contrast": 0.81,
+        "lane_intrusion_m": 0.92
+      }
+    },
+    {
+      "scenario_id": "LT-R097",
+      "category": "rare_agents",
+      "subtype": "fallen_cargo_debris",
+      "carla_town": "Town01",
+      "severity": 0.43,
+      "seed": 10096,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.0,
+        "visibility_contrast": 0.72,
+        "lane_intrusion_m": 1.17
+      }
+    },
+    {
+      "scenario_id": "LT-R098",
+      "category": "rare_agents",
+      "subtype": "fallen_cargo_debris",
+      "carla_town": "Town02",
+      "severity": 0.57,
+      "seed": 10097,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.5,
+        "visibility_contrast": 0.63,
+        "lane_intrusion_m": 1.43
+      }
+    },
+    {
+      "scenario_id": "LT-R099",
+      "category": "rare_agents",
+      "subtype": "fallen_cargo_debris",
+      "carla_town": "Town03",
+      "severity": 0.71,
+      "seed": 10098,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 2.98,
+        "visibility_contrast": 0.54,
+        "lane_intrusion_m": 1.68
+      }
+    },
+    {
+      "scenario_id": "LT-R100",
+      "category": "rare_agents",
+      "subtype": "fallen_cargo_debris",
+      "carla_town": "Town04",
+      "severity": 0.85,
+      "seed": 10099,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 3.48,
+        "visibility_contrast": 0.45,
+        "lane_intrusion_m": 1.93
+      }
+    },
+    {
+      "scenario_id": "LT-R101",
+      "category": "rare_agents",
+      "subtype": "fallen_cargo_debris",
+      "carla_town": "Town05",
+      "severity": 0.99,
+      "seed": 10100,
+      "parameters": {
+        "agent_count": 5.0,
+        "crossing_velocity_ms": 3.96,
+        "visibility_contrast": 0.36,
+        "lane_intrusion_m": 2.18
+      }
+    },
+    {
+      "scenario_id": "LT-R102",
+      "category": "rare_agents",
+      "subtype": "unusual_micromobility",
+      "carla_town": "Town10HD",
+      "severity": 0.15,
+      "seed": 10101,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.02,
+        "visibility_contrast": 0.9,
+        "lane_intrusion_m": 0.67
+      }
+    },
+    {
+      "scenario_id": "LT-R103",
+      "category": "rare_agents",
+      "subtype": "unusual_micromobility",
+      "carla_town": "Town01",
+      "severity": 0.29,
+      "seed": 10102,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.51,
+        "visibility_contrast": 0.81,
+        "lane_intrusion_m": 0.92
+      }
+    },
+    {
+      "scenario_id": "LT-R104",
+      "category": "rare_agents",
+      "subtype": "unusual_micromobility",
+      "carla_town": "Town02",
+      "severity": 0.43,
+      "seed": 10103,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.0,
+        "visibility_contrast": 0.72,
+        "lane_intrusion_m": 1.17
+      }
+    },
+    {
+      "scenario_id": "LT-R105",
+      "category": "rare_agents",
+      "subtype": "unusual_micromobility",
+      "carla_town": "Town03",
+      "severity": 0.57,
+      "seed": 10104,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.5,
+        "visibility_contrast": 0.63,
+        "lane_intrusion_m": 1.43
+      }
+    },
+    {
+      "scenario_id": "LT-R106",
+      "category": "rare_agents",
+      "subtype": "unusual_micromobility",
+      "carla_town": "Town04",
+      "severity": 0.71,
+      "seed": 10105,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 2.98,
+        "visibility_contrast": 0.54,
+        "lane_intrusion_m": 1.68
+      }
+    },
+    {
+      "scenario_id": "LT-R107",
+      "category": "rare_agents",
+      "subtype": "unusual_micromobility",
+      "carla_town": "Town05",
+      "severity": 0.85,
+      "seed": 10106,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 3.48,
+        "visibility_contrast": 0.45,
+        "lane_intrusion_m": 1.93
+      }
+    },
+    {
+      "scenario_id": "LT-R108",
+      "category": "rare_agents",
+      "subtype": "unusual_micromobility",
+      "carla_town": "Town10HD",
+      "severity": 0.99,
+      "seed": 10107,
+      "parameters": {
+        "agent_count": 5.0,
+        "crossing_velocity_ms": 3.96,
+        "visibility_contrast": 0.36,
+        "lane_intrusion_m": 2.18
+      }
+    },
+    {
+      "scenario_id": "LT-R109",
+      "category": "rare_agents",
+      "subtype": "emergency_vehicle_yield",
+      "carla_town": "Town01",
+      "severity": 0.15,
+      "seed": 10108,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.02,
+        "visibility_contrast": 0.9,
+        "lane_intrusion_m": 0.67
+      }
+    },
+    {
+      "scenario_id": "LT-R110",
+      "category": "rare_agents",
+      "subtype": "emergency_vehicle_yield",
+      "carla_town": "Town02",
+      "severity": 0.29,
+      "seed": 10109,
+      "parameters": {
+        "agent_count": 2.0,
+        "crossing_velocity_ms": 1.51,
+        "visibility_contrast": 0.81,
+        "lane_intrusion_m": 0.92
+      }
+    },
+    {
+      "scenario_id": "LT-R111",
+      "category": "rare_agents",
+      "subtype": "emergency_vehicle_yield",
+      "carla_town": "Town03",
+      "severity": 0.43,
+      "seed": 10110,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.0,
+        "visibility_contrast": 0.72,
+        "lane_intrusion_m": 1.17
+      }
+    },
+    {
+      "scenario_id": "LT-R112",
+      "category": "rare_agents",
+      "subtype": "emergency_vehicle_yield",
+      "carla_town": "Town04",
+      "severity": 0.57,
+      "seed": 10111,
+      "parameters": {
+        "agent_count": 3.0,
+        "crossing_velocity_ms": 2.5,
+        "visibility_contrast": 0.63,
+        "lane_intrusion_m": 1.43
+      }
+    },
+    {
+      "scenario_id": "LT-R113",
+      "category": "rare_agents",
+      "subtype": "emergency_vehicle_yield",
+      "carla_town": "Town05",
+      "severity": 0.71,
+      "seed": 10112,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 2.98,
+        "visibility_contrast": 0.54,
+        "lane_intrusion_m": 1.68
+      }
+    },
+    {
+      "scenario_id": "LT-R114",
+      "category": "rare_agents",
+      "subtype": "emergency_vehicle_yield",
+      "carla_town": "Town10HD",
+      "severity": 0.85,
+      "seed": 10113,
+      "parameters": {
+        "agent_count": 4.0,
+        "crossing_velocity_ms": 3.48,
+        "visibility_contrast": 0.45,
+        "lane_intrusion_m": 1.93
+      }
+    },
+    {
+      "scenario_id": "LT-R115",
+      "category": "rare_agents",
+      "subtype": "emergency_vehicle_yield",
+      "carla_town": "Town01",
+      "severity": 0.99,
+      "seed": 10114,
+      "parameters": {
+        "agent_count": 5.0,
+        "crossing_velocity_ms": 3.96,
+        "visibility_contrast": 0.36,
+        "lane_intrusion_m": 2.18
+      }
+    },
+    {
+      "scenario_id": "LT-M116",
+      "category": "map_perturbation",
+      "subtype": "closed_lane_workzone",
+      "carla_town": "Town04",
+      "severity": 0.15,
+      "seed": 10115,
+      "parameters": {
+        "centerline_lateral_shift_m": 0.95,
+        "corrupted_edge_fraction": 0.21,
+        "closure_length_m": 24.8,
+        "sign_occlusion_prob": 0.19
+      }
+    },
+    {
+      "scenario_id": "LT-M117",
+      "category": "map_perturbation",
+      "subtype": "closed_lane_workzone",
+      "carla_town": "Town05",
+      "severity": 0.29,
+      "seed": 10116,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.37,
+        "corrupted_edge_fraction": 0.3,
+        "closure_length_m": 33.8,
+        "sign_occlusion_prob": 0.27
+      }
+    },
+    {
+      "scenario_id": "LT-M118",
+      "category": "map_perturbation",
+      "subtype": "closed_lane_workzone",
+      "carla_town": "Town10HD",
+      "severity": 0.43,
+      "seed": 10117,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.79,
+        "corrupted_edge_fraction": 0.4,
+        "closure_length_m": 43.0,
+        "sign_occlusion_prob": 0.36
+      }
+    },
+    {
+      "scenario_id": "LT-M119",
+      "category": "map_perturbation",
+      "subtype": "closed_lane_workzone",
+      "carla_town": "Town01",
+      "severity": 0.57,
+      "seed": 10118,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.21,
+        "corrupted_edge_fraction": 0.5,
+        "closure_length_m": 52.0,
+        "sign_occlusion_prob": 0.44
+      }
+    },
+    {
+      "scenario_id": "LT-M120",
+      "category": "map_perturbation",
+      "subtype": "closed_lane_workzone",
+      "carla_town": "Town02",
+      "severity": 0.71,
+      "seed": 10119,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.63,
+        "corrupted_edge_fraction": 0.6,
+        "closure_length_m": 61.1,
+        "sign_occlusion_prob": 0.53
+      }
+    },
+    {
+      "scenario_id": "LT-M121",
+      "category": "map_perturbation",
+      "subtype": "closed_lane_workzone",
+      "carla_town": "Town03",
+      "severity": 0.85,
+      "seed": 10120,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.05,
+        "corrupted_edge_fraction": 0.69,
+        "closure_length_m": 70.2,
+        "sign_occlusion_prob": 0.61
+      }
+    },
+    {
+      "scenario_id": "LT-M122",
+      "category": "map_perturbation",
+      "subtype": "closed_lane_workzone",
+      "carla_town": "Town04",
+      "severity": 0.99,
+      "seed": 10121,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.47,
+        "corrupted_edge_fraction": 0.79,
+        "closure_length_m": 79.3,
+        "sign_occlusion_prob": 0.69
+      }
+    },
+    {
+      "scenario_id": "LT-M123",
+      "category": "map_perturbation",
+      "subtype": "temporary_detour_signage",
+      "carla_town": "Town05",
+      "severity": 0.15,
+      "seed": 10122,
+      "parameters": {
+        "centerline_lateral_shift_m": 0.95,
+        "corrupted_edge_fraction": 0.21,
+        "closure_length_m": 24.8,
+        "sign_occlusion_prob": 0.19
+      }
+    },
+    {
+      "scenario_id": "LT-M124",
+      "category": "map_perturbation",
+      "subtype": "temporary_detour_signage",
+      "carla_town": "Town10HD",
+      "severity": 0.29,
+      "seed": 10123,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.37,
+        "corrupted_edge_fraction": 0.3,
+        "closure_length_m": 33.8,
+        "sign_occlusion_prob": 0.27
+      }
+    },
+    {
+      "scenario_id": "LT-M125",
+      "category": "map_perturbation",
+      "subtype": "temporary_detour_signage",
+      "carla_town": "Town01",
+      "severity": 0.43,
+      "seed": 10124,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.79,
+        "corrupted_edge_fraction": 0.4,
+        "closure_length_m": 43.0,
+        "sign_occlusion_prob": 0.36
+      }
+    },
+    {
+      "scenario_id": "LT-M126",
+      "category": "map_perturbation",
+      "subtype": "temporary_detour_signage",
+      "carla_town": "Town02",
+      "severity": 0.57,
+      "seed": 10125,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.21,
+        "corrupted_edge_fraction": 0.5,
+        "closure_length_m": 52.0,
+        "sign_occlusion_prob": 0.44
+      }
+    },
+    {
+      "scenario_id": "LT-M127",
+      "category": "map_perturbation",
+      "subtype": "temporary_detour_signage",
+      "carla_town": "Town03",
+      "severity": 0.71,
+      "seed": 10126,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.63,
+        "corrupted_edge_fraction": 0.6,
+        "closure_length_m": 61.1,
+        "sign_occlusion_prob": 0.53
+      }
+    },
+    {
+      "scenario_id": "LT-M128",
+      "category": "map_perturbation",
+      "subtype": "temporary_detour_signage",
+      "carla_town": "Town04",
+      "severity": 0.85,
+      "seed": 10127,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.05,
+        "corrupted_edge_fraction": 0.69,
+        "closure_length_m": 70.2,
+        "sign_occlusion_prob": 0.61
+      }
+    },
+    {
+      "scenario_id": "LT-M129",
+      "category": "map_perturbation",
+      "subtype": "temporary_detour_signage",
+      "carla_town": "Town05",
+      "severity": 0.99,
+      "seed": 10128,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.47,
+        "corrupted_edge_fraction": 0.79,
+        "closure_length_m": 79.3,
+        "sign_occlusion_prob": 0.69
+      }
+    },
+    {
+      "scenario_id": "LT-M130",
+      "category": "map_perturbation",
+      "subtype": "pre_publication_lane_shift",
+      "carla_town": "Town10HD",
+      "severity": 0.15,
+      "seed": 10129,
+      "parameters": {
+        "centerline_lateral_shift_m": 0.95,
+        "corrupted_edge_fraction": 0.21,
+        "closure_length_m": 24.8,
+        "sign_occlusion_prob": 0.19
+      }
+    },
+    {
+      "scenario_id": "LT-M131",
+      "category": "map_perturbation",
+      "subtype": "pre_publication_lane_shift",
+      "carla_town": "Town01",
+      "severity": 0.29,
+      "seed": 10130,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.37,
+        "corrupted_edge_fraction": 0.3,
+        "closure_length_m": 33.8,
+        "sign_occlusion_prob": 0.27
+      }
+    },
+    {
+      "scenario_id": "LT-M132",
+      "category": "map_perturbation",
+      "subtype": "pre_publication_lane_shift",
+      "carla_town": "Town02",
+      "severity": 0.43,
+      "seed": 10131,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.79,
+        "corrupted_edge_fraction": 0.4,
+        "closure_length_m": 43.0,
+        "sign_occlusion_prob": 0.36
+      }
+    },
+    {
+      "scenario_id": "LT-M133",
+      "category": "map_perturbation",
+      "subtype": "pre_publication_lane_shift",
+      "carla_town": "Town03",
+      "severity": 0.57,
+      "seed": 10132,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.21,
+        "corrupted_edge_fraction": 0.5,
+        "closure_length_m": 52.0,
+        "sign_occlusion_prob": 0.44
+      }
+    },
+    {
+      "scenario_id": "LT-M134",
+      "category": "map_perturbation",
+      "subtype": "pre_publication_lane_shift",
+      "carla_town": "Town04",
+      "severity": 0.71,
+      "seed": 10133,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.63,
+        "corrupted_edge_fraction": 0.6,
+        "closure_length_m": 61.1,
+        "sign_occlusion_prob": 0.53
+      }
+    },
+    {
+      "scenario_id": "LT-M135",
+      "category": "map_perturbation",
+      "subtype": "pre_publication_lane_shift",
+      "carla_town": "Town05",
+      "severity": 0.85,
+      "seed": 10134,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.05,
+        "corrupted_edge_fraction": 0.69,
+        "closure_length_m": 70.2,
+        "sign_occlusion_prob": 0.61
+      }
+    },
+    {
+      "scenario_id": "LT-M136",
+      "category": "map_perturbation",
+      "subtype": "pre_publication_lane_shift",
+      "carla_town": "Town10HD",
+      "severity": 0.99,
+      "seed": 10135,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.47,
+        "corrupted_edge_fraction": 0.79,
+        "closure_length_m": 79.3,
+        "sign_occlusion_prob": 0.69
+      }
+    },
+    {
+      "scenario_id": "LT-M137",
+      "category": "map_perturbation",
+      "subtype": "missing_crosswalk_marking",
+      "carla_town": "Town01",
+      "severity": 0.15,
+      "seed": 10136,
+      "parameters": {
+        "centerline_lateral_shift_m": 0.95,
+        "corrupted_edge_fraction": 0.21,
+        "closure_length_m": 24.8,
+        "sign_occlusion_prob": 0.19
+      }
+    },
+    {
+      "scenario_id": "LT-M138",
+      "category": "map_perturbation",
+      "subtype": "missing_crosswalk_marking",
+      "carla_town": "Town02",
+      "severity": 0.29,
+      "seed": 10137,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.37,
+        "corrupted_edge_fraction": 0.3,
+        "closure_length_m": 33.8,
+        "sign_occlusion_prob": 0.27
+      }
+    },
+    {
+      "scenario_id": "LT-M139",
+      "category": "map_perturbation",
+      "subtype": "missing_crosswalk_marking",
+      "carla_town": "Town03",
+      "severity": 0.43,
+      "seed": 10138,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.79,
+        "corrupted_edge_fraction": 0.4,
+        "closure_length_m": 43.0,
+        "sign_occlusion_prob": 0.36
+      }
+    },
+    {
+      "scenario_id": "LT-M140",
+      "category": "map_perturbation",
+      "subtype": "missing_crosswalk_marking",
+      "carla_town": "Town04",
+      "severity": 0.57,
+      "seed": 10139,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.21,
+        "corrupted_edge_fraction": 0.5,
+        "closure_length_m": 52.0,
+        "sign_occlusion_prob": 0.44
+      }
+    },
+    {
+      "scenario_id": "LT-M141",
+      "category": "map_perturbation",
+      "subtype": "missing_crosswalk_marking",
+      "carla_town": "Town05",
+      "severity": 0.71,
+      "seed": 10140,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.63,
+        "corrupted_edge_fraction": 0.6,
+        "closure_length_m": 61.1,
+        "sign_occlusion_prob": 0.53
+      }
+    },
+    {
+      "scenario_id": "LT-M142",
+      "category": "map_perturbation",
+      "subtype": "missing_crosswalk_marking",
+      "carla_town": "Town10HD",
+      "severity": 0.85,
+      "seed": 10141,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.05,
+        "corrupted_edge_fraction": 0.69,
+        "closure_length_m": 70.2,
+        "sign_occlusion_prob": 0.61
+      }
+    },
+    {
+      "scenario_id": "LT-M143",
+      "category": "map_perturbation",
+      "subtype": "missing_crosswalk_marking",
+      "carla_town": "Town01",
+      "severity": 0.99,
+      "seed": 10142,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.47,
+        "corrupted_edge_fraction": 0.79,
+        "closure_length_m": 79.3,
+        "sign_occlusion_prob": 0.69
+      }
+    },
+    {
+      "scenario_id": "LT-M144",
+      "category": "map_perturbation",
+      "subtype": "dynamic_reversible_lane",
+      "carla_town": "Town02",
+      "severity": 0.15,
+      "seed": 10143,
+      "parameters": {
+        "centerline_lateral_shift_m": 0.95,
+        "corrupted_edge_fraction": 0.21,
+        "closure_length_m": 24.8,
+        "sign_occlusion_prob": 0.19
+      }
+    },
+    {
+      "scenario_id": "LT-M145",
+      "category": "map_perturbation",
+      "subtype": "dynamic_reversible_lane",
+      "carla_town": "Town03",
+      "severity": 0.29,
+      "seed": 10144,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.37,
+        "corrupted_edge_fraction": 0.3,
+        "closure_length_m": 33.8,
+        "sign_occlusion_prob": 0.27
+      }
+    },
+    {
+      "scenario_id": "LT-M146",
+      "category": "map_perturbation",
+      "subtype": "dynamic_reversible_lane",
+      "carla_town": "Town04",
+      "severity": 0.43,
+      "seed": 10145,
+      "parameters": {
+        "centerline_lateral_shift_m": 1.79,
+        "corrupted_edge_fraction": 0.4,
+        "closure_length_m": 43.0,
+        "sign_occlusion_prob": 0.36
+      }
+    },
+    {
+      "scenario_id": "LT-M147",
+      "category": "map_perturbation",
+      "subtype": "dynamic_reversible_lane",
+      "carla_town": "Town05",
+      "severity": 0.57,
+      "seed": 10146,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.21,
+        "corrupted_edge_fraction": 0.5,
+        "closure_length_m": 52.0,
+        "sign_occlusion_prob": 0.44
+      }
+    },
+    {
+      "scenario_id": "LT-M148",
+      "category": "map_perturbation",
+      "subtype": "dynamic_reversible_lane",
+      "carla_town": "Town10HD",
+      "severity": 0.71,
+      "seed": 10147,
+      "parameters": {
+        "centerline_lateral_shift_m": 2.63,
+        "corrupted_edge_fraction": 0.6,
+        "closure_length_m": 61.1,
+        "sign_occlusion_prob": 0.53
+      }
+    },
+    {
+      "scenario_id": "LT-M149",
+      "category": "map_perturbation",
+      "subtype": "dynamic_reversible_lane",
+      "carla_town": "Town01",
+      "severity": 0.85,
+      "seed": 10148,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.05,
+        "corrupted_edge_fraction": 0.69,
+        "closure_length_m": 70.2,
+        "sign_occlusion_prob": 0.61
+      }
+    },
+    {
+      "scenario_id": "LT-M150",
+      "category": "map_perturbation",
+      "subtype": "dynamic_reversible_lane",
+      "carla_town": "Town02",
+      "severity": 0.99,
+      "seed": 10149,
+      "parameters": {
+        "centerline_lateral_shift_m": 3.47,
+        "corrupted_edge_fraction": 0.79,
+        "closure_length_m": 79.3,
+        "sign_occlusion_prob": 0.69
+      }
+    }
+  ]
+}
