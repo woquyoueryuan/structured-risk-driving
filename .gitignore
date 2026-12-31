@@ -1,0 +1,24 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv*/
+venv/
+*.egg-info/
+
+# Datasets, checkpoints, and large simulation artifacts
+/data/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.tar.gz
+*.tgz
+*.zip
+*.whl
+.resized_cache_*/
+
+# Local logs & OS files
+*.log
+.DS_Store
+Thumbs.db

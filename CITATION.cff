@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "Structured Scene Representation and Risk-Coupled World Models for Trustworthy End-to-End Autonomous Driving"
+message: "If you use this codebase, formal verification suite, or 150-scenario long-tail benchmark catalogue, please cite this work."
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/woquyoueryuan/structured-risk-driving"
+authors:
+  - family-names: Liu
+    given-names: Ze
+    orcid: "https://orcid.org/0000-0002-0801-236X"
+    email: liuzee1314@foxmail.com
+    affiliation: "Automotive Engineering Research Institute, Jiangsu University"
+  - family-names: Wang
+    given-names: Hai
+    affiliation: "Automotive Engineering Research Institute, Jiangsu University"
+  - family-names: Wang
+    given-names: Jianqiang
+    affiliation: "School of Vehicle and Mobility, Tsinghua University"
+  - family-names: Cai
+    given-names: Yingfeng
+    affiliation: "Automotive Engineering Research Institute, Jiangsu University"
+  - family-names: Chen
+    given-names: Long
+    affiliation: "Automotive Engineering Research Institute, Jiangsu University"
+  - family-names: Yu
+    given-names: Wenhao
+    affiliation: "School of Vehicle and Mobility, Tsinghua University"
+  - family-names: Yuan
+    given-names: Quan
+    affiliation: "School of Vehicle and Mobility, Tsinghua University"
+keywords:
+  - autonomous driving
+  - world models
+  - structured scene representation
+  - conformal risk control
+  - lipschitz continuity
+  - pac-bayes
