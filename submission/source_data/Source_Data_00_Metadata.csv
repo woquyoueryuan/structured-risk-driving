@@ -1,0 +1,10 @@
+Field,Value
+Dataset / Benchmark,"nuScenes v1.0-trainval (700 train / 150 val, 28,130 / 6,019 keyframes) + Map Expansion v1.3 + CARLA v0.9.15 (1,200 real-to-sim episodes)"
+Hardware,NVIDIA GeForce RTX 2080 Ti
+Software Stack,"Python 3.10.12, PyTorch 2.6.0+cu124, CARLA v0.9.15"
+Trainval GPU Hours,49.5
+Trainval Models Audited,13
+CARLA Zero-Shot Episodes,1200
+Timestamp,2026-12-31T14:03:31
+Source Log File,results/experiment_logs.json
+Verified Real GPU Execution,True

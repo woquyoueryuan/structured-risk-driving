@@ -1,0 +1,17 @@
+Method,Source,L2_1s_m,L2_2s_m,L2_3s_m,L2_Avg_m,minADE_K6_m,Coll_1s_pct,Coll_2s_pct,Coll_3s_pct,Coll_Avg_pct,Lane_Excursion_pct,Jerk_RMS_ms3,Rel_Progress,ECE_15bin,NLL,Mean_Epistemic_Std,Delta_OOD_pct,CARLA_ZeroShot_RC_pct
+Ours (full),"RTX 2080 Ti (nuScenes v1.0-trainval, 3 seeds: 42/1024/2025)",0.2289,0.4875,0.8802,0.5322,0.4092,0.006,0.211,0.703,0.306,4.17,0.22,0.973,0.1675,0.7193,0.028,-25.44,22.72
+Ablation: -Topology,"RTX 2080 Ti (nuScenes v1.0-trainval, seed 42)",0.2342,0.5004,0.9036,0.5461,0.4134,0.008,0.184,0.598,0.263,4.222,0.224,1.027,0.2199,0.7754,0.0275,-24.34,3.18
+Ablation: -Interaction,"RTX 2080 Ti (nuScenes v1.0-trainval, seed 42)",0.2307,0.494,0.8942,0.5396,0.418,0.0,0.218,0.715,0.311,4.205,0.172,0.949,0.1941,0.7439,0.0279,-24.01,40.47
+Ablation: -Risk field,"RTX 2080 Ti (nuScenes v1.0-trainval, seed 42)",0.2281,0.4861,0.8748,0.5297,0.4063,0.025,0.23,0.729,0.328,4.172,0.185,0.988,0.4603,1.7083,0.0471,-24.72,12.81
+Ablation: Decoupled WM,"RTX 2080 Ti (nuScenes v1.0-trainval, seed 42)",0.2276,0.4839,0.8723,0.5279,0.4062,0.025,0.222,0.726,0.324,4.172,0.286,0.986,0.2002,0.7521,0.0278,-25.69,14.01
+Ablation: No SNGP,"RTX 2080 Ti (nuScenes v1.0-trainval, seed 42)",0.2344,0.5038,0.9114,0.5499,0.4189,0.0,0.235,0.787,0.341,4.205,0.181,0.942,0.2037,0.7529,0.05,-23.82,10.73
+Baseline: Dense BEV,"RTX 2080 Ti (nuScenes v1.0-trainval, seed 42)",0.2499,0.5176,0.9245,0.564,0.4216,0.025,0.314,0.983,0.441,4.172,0.442,0.948,0.1992,0.7538,0.0272,-23.69,0.31
+Sparse 50% labels,"RTX 2080 Ti (nuScenes v1.0-trainval sparse + Phase 2 TC, seed 42)",0.2401,0.5033,0.904,0.5491,0.4149,,,,,,,,0.4589,1.6767,0.039,-23.61,
+Sparse 25% labels,"RTX 2080 Ti (nuScenes v1.0-trainval sparse + Phase 2 TC, seed 42)",0.3203,0.5913,1.0216,0.6444,0.8,,,,,,,,0.3378,1.0042,0.0561,-19.94,
+Sparse 10% labels,"RTX 2080 Ti (nuScenes v1.0-trainval sparse + Phase 2 TC, seed 42)",0.238,0.503,0.8978,0.5463,0.5025,,,,,,,,0.2738,0.873,0.0899,-24.82,
+Sparse 5% labels,"RTX 2080 Ti (nuScenes v1.0-trainval sparse + Phase 2 TC, seed 42)",0.2529,0.5129,0.9028,0.5562,0.4565,,,,,,,,0.253,0.8428,0.2406,-24.56,
+ST-P3†,"Published (Hu et al., ECCV 2022)",1.33,2.11,2.9,2.11,,0.23,0.62,1.27,0.71,,,,,,,,
+UniAD†,"Published (Hu et al., CVPR 2023 (standard UniAD protocol))",0.48,0.96,1.65,1.03,,0.05,0.17,0.71,0.31,,,,,,,,
+UniAD (ego-status)†,"Published (Hu et al., CVPR 2023 / VAD protocol)",0.45,0.7,1.04,0.73,,0.62,0.58,0.63,0.61,,,,,,,,
+VAD-Base†,"Published (Jiang et al., ICCV 2023)",0.41,0.7,1.05,0.72,,0.03,0.19,0.43,0.21,,,,,,,,
+SparseDrive-S†,"Published (Sun et al., ICRA 2025)",0.29,0.58,0.96,0.61,,0.01,0.05,0.18,0.08,,,,,,,,

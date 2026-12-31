@@ -1,0 +1,29 @@
+Method,Natural_Slice,N_Frames,L2_3s_m,Coll_Avg_pct,Lane_Excursion_pct
+Ours (full),clear_day,4405,0.8408,0.334,3.988
+Ours (full),rain_night,1564,1.016,0.23,5.264
+Ours (full),rare_agents,3586,0.8901,0.315,4.852
+Ours (full),dense_traffic,2455,0.8285,0.41,4.956
+Ablation: -Topology,clear_day,4405,0.8613,0.275,4.177
+Ablation: -Topology,rain_night,1564,1.0483,0.231,5.307
+Ablation: -Topology,rare_agents,3586,0.9111,0.254,4.796
+Ablation: -Topology,dense_traffic,2455,0.8416,0.328,5.499
+Ablation: -Interaction,clear_day,4405,0.859,0.341,4.495
+Ablation: -Interaction,rain_night,1564,1.0163,0.227,5.243
+Ablation: -Interaction,rare_agents,3586,0.9036,0.319,5.298
+Ablation: -Interaction,dense_traffic,2455,0.8511,0.434,5.866
+Ablation: -Risk field,clear_day,4405,0.8382,0.36,5.653
+Ablation: -Risk field,rain_night,1564,1.0027,0.238,5.051
+Ablation: -Risk field,rare_agents,3586,0.8835,0.343,5.912
+Ablation: -Risk field,dense_traffic,2455,0.8261,0.451,6.029
+Ablation: Decoupled WM,clear_day,4405,0.8357,0.355,3.814
+Ablation: Decoupled WM,rain_night,1564,1.001,0.238,5.307
+Ablation: Decoupled WM,rare_agents,3586,0.8816,0.341,4.713
+Ablation: Decoupled WM,dense_traffic,2455,0.8241,0.442,4.847
+Ablation: No SNGP,clear_day,4405,0.8737,0.377,4.109
+Ablation: No SNGP,rain_night,1564,1.0406,0.238,5.243
+Ablation: No SNGP,rare_agents,3586,0.9193,0.359,4.88
+Ablation: No SNGP,dense_traffic,2455,0.8606,0.474,5.295
+Baseline: Dense BEV,clear_day,4405,0.8899,0.492,3.837
+Baseline: Dense BEV,rain_night,1564,1.046,0.295,5.307
+Baseline: Dense BEV,rare_agents,3586,0.9353,0.479,4.769
+Baseline: Dense BEV,dense_traffic,2455,0.8901,0.678,4.888

@@ -1,0 +1,5 @@
+Model,Rain_Night_Vis_pct,Rare_Agents_pct,Dense_Interaction_pct,Other_Residual_pct
+"Ours (full, s42)",1.893,3.217,0.352,1.039
+Baseline: Dense BEV,1.86,3.552,0.285,1.173
+Ablation: -Risk field,3.15,9.834,2.061,5.043
+Ablation: No SNGP,1.893,3.25,0.436,1.089
